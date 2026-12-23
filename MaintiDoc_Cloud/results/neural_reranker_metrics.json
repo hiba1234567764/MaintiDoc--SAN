@@ -1,0 +1,167 @@
+{
+  "train_pairs": 72,
+  "validation_pairs": 32,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 1.5569079353978548,
+      "validation_loss": 1.5609942376613617
+    }
+  ],
+  "trainable_parameters": 1922689,
+  "base_model": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+  "test": {
+    "Recall@5": 1.0,
+    "nDCG@5": 1.0,
+    "MRR@10": 1.0
+  },
+  "details": [
+    {
+      "question": "Que signifie le code AL-01 ?",
+      "ranked_pages": [
+        5,
+        9,
+        7,
+        8,
+        2,
+        1,
+        4,
+        6,
+        3
+      ],
+      "Recall@5": 1.0,
+      "nDCG@5": 1.0,
+      "MRR@10": 1.0
+    },
+    {
+      "question": "Quelle est la signification de AL-02 ?",
+      "ranked_pages": [
+        5,
+        3,
+        9,
+        2,
+        4,
+        1,
+        6
+      ],
+      "Recall@5": 1.0,
+      "nDCG@5": 1.0,
+      "MRR@10": 1.0
+    },
+    {
+      "question": "Que représente AL-03 rouge ?",
+      "ranked_pages": [
+        5,
+        1,
+        9,
+        2,
+        4,
+        3,
+        6
+      ],
+      "Recall@5": 1.0,
+      "nDCG@5": 1.0,
+      "MRR@10": 1.0
+    },
+    {
+      "question": "Quel code d'alerte indique une capacité libre faible ?",
+      "ranked_pages": [
+        5,
+        9,
+        4,
+        1,
+        3,
+        2,
+        7,
+        6
+      ],
+      "Recall@5": 1.0,
+      "nDCG@5": 1.0,
+      "MRR@10": 1.0
+    },
+    {
+      "question": "Peut-on conclure une cause précise à partir d'un voyant orange seul ?",
+      "ranked_pages": [
+        5,
+        6,
+        1,
+        4,
+        9,
+        8,
+        3,
+        2
+      ],
+      "Recall@5": 1.0,
+      "nDCG@5": 1.0,
+      "MRR@10": 1.0
+    },
+    {
+      "question": "Quelle intervention fictive est associée au disque B03 ?",
+      "ranked_pages": [
+        7,
+        4,
+        9,
+        6,
+        2,
+        1,
+        3,
+        5,
+        8
+      ],
+      "Recall@5": 1.0,
+      "nDCG@5": 1.0,
+      "MRR@10": 1.0
+    },
+    {
+      "question": "Quel incident mentionne HBA1 et Fabric A ?",
+      "ranked_pages": [
+        7,
+        3,
+        9,
+        1,
+        8,
+        2,
+        6,
+        4,
+        5
+      ],
+      "Recall@5": 1.0,
+      "nDCG@5": 1.0,
+      "MRR@10": 1.0
+    },
+    {
+      "question": "Quel était le taux de capacité du volume VOL-DB dans l'historique ?",
+      "ranked_pages": [
+        7,
+        1,
+        9,
+        4,
+        8,
+        3,
+        2,
+        6,
+        5
+      ],
+      "Recall@5": 1.0,
+      "nDCG@5": 1.0,
+      "MRR@10": 1.0
+    },
+    {
+      "question": "Quel événement concerne le contrôleur B ?",
+      "ranked_pages": [
+        7,
+        4,
+        2,
+        3,
+        9,
+        1,
+        6,
+        5
+      ],
+      "Recall@5": 1.0,
+      "nDCG@5": 1.0,
+      "MRR@10": 1.0
+    }
+  ],
+  "note": "Weak page labels; not definitive quality or independently verified examples."
+}

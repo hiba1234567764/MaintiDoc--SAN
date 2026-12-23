@@ -1,0 +1,37 @@
+{
+  "summary": {
+    "rrf": {
+      "Recall@5": 1.0,
+      "nDCG@5": 0.8479,
+      "MRR@10": 0.7963,
+      "seconds": 0.0742
+    },
+    "cross": {
+      "Recall@5": 1.0,
+      "nDCG@5": 1.0,
+      "MRR@10": 1.0,
+      "seconds": 1.03
+    },
+    "adapted": {
+      "Recall@5": 1.0,
+      "nDCG@5": 1.0,
+      "MRR@10": 1.0,
+      "seconds": 1.0358
+    }
+  },
+  "adaptation": {
+    "coef": [
+      0.10087878730810104,
+      0.6344105057920431,
+      0.0040433305511965055
+    ],
+    "intercept": 0.5372281323150992,
+    "C": 1,
+    "train_pairs": 197,
+    "validation_pairs": 86,
+    "method": "supervised linear reranker calibration (not neural weight fine-tuning)"
+  },
+  "test_questions": 9,
+  "scope": "Page-level labels, one fictional manual, small author-annotated pilot; test questions and gold pages excluded from reranker training.",
+  "mlflow": "logged"
+}

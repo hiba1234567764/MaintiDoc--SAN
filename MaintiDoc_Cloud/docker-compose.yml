@@ -1,0 +1,23 @@
+services:
+  web:
+    build: .
+    env_file: .env
+    environment:
+      MD_QDRANT_URL: http://qdrant:6333
+    ports:
+      - "7860:7860"
+    volumes:
+      - maintidoc_runtime:/home/app/runtime
+      - hf_cache:/home/app/.cache/huggingface
+    depends_on:
+      - qdrant
+  qdrant:
+    image: qdrant/qdrant:v1.15.5
+    volumes:
+      - qdrant_data:/qdrant/storage
+    # Internal Docker network only: no direct public vector DB port.
+    restart: unless-stopped
+volumes:
+  maintidoc_runtime:
+  hf_cache:
+  qdrant_data:

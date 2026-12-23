@@ -1,0 +1,12 @@
+{
+  "coef": [
+    0.10087878730810104,
+    0.6344105057920431,
+    0.0040433305511965055
+  ],
+  "intercept": 0.5372281323150992,
+  "C": 1,
+  "train_pairs": 197,
+  "validation_pairs": 86,
+  "method": "supervised linear reranker calibration (not neural weight fine-tuning)"
+}

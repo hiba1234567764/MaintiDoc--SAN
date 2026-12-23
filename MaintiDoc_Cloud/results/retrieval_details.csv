@@ -1,0 +1,28 @@
+question,mode,expected_pages,ranked_pages,seconds,Recall@5,nDCG@5,MRR@10
+Que signifie le code AL-01 ?,rrf,[5],"[5, 1, 9, 2, 4, 6, 3, 7, 8]",0.1,1.0,1.0,1.0
+Que signifie le code AL-01 ?,cross,[5],"[5, 9, 7, 8, 2, 1, 4, 6, 3]",0.98,1.0,1.0,1.0
+Que signifie le code AL-01 ?,adapted,[5],"[5, 7, 9, 8, 2, 1, 6, 4, 3]",0.973,1.0,1.0,1.0
+Quelle est la signification de AL-02 ?,rrf,[5],"[5, 6, 1, 2, 9, 3, 4]",0.061,1.0,1.0,1.0
+Quelle est la signification de AL-02 ?,cross,[5],"[5, 3, 9, 2, 4, 1, 6]",1.005,1.0,1.0,1.0
+Quelle est la signification de AL-02 ?,adapted,[5],"[5, 3, 2, 4, 6, 9, 1]",1.01,1.0,1.0,1.0
+Que représente AL-03 rouge ?,rrf,[5],"[5, 1, 9, 2, 4, 6, 3]",0.08,1.0,1.0,1.0
+Que représente AL-03 rouge ?,cross,[5],"[5, 1, 9, 2, 4, 3, 6]",0.963,1.0,1.0,1.0
+Que représente AL-03 rouge ?,adapted,[5],"[5, 1, 9, 2, 4, 3, 6]",0.96,1.0,1.0,1.0
+Quel code d'alerte indique une capacité libre faible ?,rrf,[5],"[5, 6, 4, 9, 1, 3, 2, 7]",0.072,1.0,1.0,1.0
+Quel code d'alerte indique une capacité libre faible ?,cross,[5],"[5, 9, 4, 1, 3, 2, 7, 6]",0.997,1.0,1.0,1.0
+Quel code d'alerte indique une capacité libre faible ?,adapted,[5],"[5, 9, 4, 6, 7, 1, 3, 2]",0.993,1.0,1.0,1.0
+Peut-on conclure une cause précise à partir d'un voyant orange seul ?,rrf,[5],"[5, 6, 2, 4, 8, 1, 3, 9]",0.075,1.0,1.0,1.0
+Peut-on conclure une cause précise à partir d'un voyant orange seul ?,cross,[5],"[5, 6, 1, 4, 9, 8, 3, 2]",1.077,1.0,1.0,1.0
+Peut-on conclure une cause précise à partir d'un voyant orange seul ?,adapted,[5],"[5, 6, 4, 1, 9, 2, 8, 3]",1.077,1.0,1.0,1.0
+Quelle intervention fictive est associée au disque B03 ?,rrf,[7],"[4, 7, 5, 9, 1, 2, 3, 6, 8]",0.076,1.0,0.6309297535714575,0.5
+Quelle intervention fictive est associée au disque B03 ?,cross,[7],"[7, 4, 9, 6, 2, 1, 3, 5, 8]",1.017,1.0,1.0,1.0
+Quelle intervention fictive est associée au disque B03 ?,adapted,[7],"[7, 4, 9, 5, 2, 6, 1, 3, 8]",1.002,1.0,1.0,1.0
+Quel incident mentionne HBA1 et Fabric A ?,rrf,[7],"[7, 2, 3, 4, 9, 5, 6, 1, 8]",0.07,1.0,1.0,1.0
+Quel incident mentionne HBA1 et Fabric A ?,cross,[7],"[7, 3, 9, 1, 2, 8, 6, 4, 5]",1.103,1.0,1.0,1.0
+Quel incident mentionne HBA1 et Fabric A ?,adapted,[7],"[7, 3, 9, 2, 6, 1, 4, 8, 5]",1.163,1.0,1.0,1.0
+Quel était le taux de capacité du volume VOL-DB dans l'historique ?,rrf,[7],"[4, 6, 7, 5, 1, 2, 3, 8, 9]",0.073,1.0,0.5,0.3333333333333333
+Quel était le taux de capacité du volume VOL-DB dans l'historique ?,cross,[7],"[7, 1, 9, 4, 8, 3, 2, 6, 5]",1.151,1.0,1.0,1.0
+Quel était le taux de capacité du volume VOL-DB dans l'historique ?,adapted,[7],"[7, 4, 1, 3, 5, 6, 9, 2, 8]",1.167,1.0,1.0,1.0
+Quel événement concerne le contrôleur B ?,rrf,[7],"[2, 4, 7, 5, 1, 6, 9, 3]",0.061,1.0,0.5,0.3333333333333333
+Quel événement concerne le contrôleur B ?,cross,[7],"[7, 4, 2, 3, 9, 1, 6, 5]",0.977,1.0,1.0,1.0
+Quel événement concerne le contrôleur B ?,adapted,[7],"[7, 4, 2, 3, 9, 1, 6, 5]",0.977,1.0,1.0,1.0

@@ -1,0 +1,18 @@
+# Cloud CPU environment only (Python 3.11 recommended); Kaggle requirements unchanged.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.9.1+cpu
+torchvision==0.24.1+cpu
+numpy>=1.26,<3
+pymupdf>=1.25,<2
+Pillow>=10,<13
+qdrant-client>=1.14,<2
+sentence-transformers>=5.1,<6
+transformers>=4.57.1,<5
+scikit-learn>=1.5,<2
+mcp>=1.29,<2
+langchain-core>=1.0,<2
+langgraph>=1.0,<2
+pydantic>=2.10,<3
+openai>=1.90,<3
+streamlit>=1.45,<2
+python-dotenv>=1.0,<2
