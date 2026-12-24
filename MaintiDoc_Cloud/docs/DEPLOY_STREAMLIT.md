@@ -21,5 +21,7 @@ MD_API_KEY = "REMPLACER_PAR_VOTRE_CLE_API"
 8. Les données envoyées à l'API comprennent la question, les preuves récupérées et les images. Utiliser uniquement des données fictives que l'enseignant autorise à transmettre au fournisseur distant. La base Qdrant et SQLite utilisent le disque temporaire de l'hébergement ; tickets et journal ne sont pas garantis persistants après réinitialisation.
 9. Si un dépassement mémoire apparaît, conserver le déploiement privé et vérifier les logs. Les offres gratuites ne garantissent pas assez de RAM ou un service API disponible. Un hébergeur Docker avec plus de mémoire peut être nécessaire.
 
+Appels vocaux et vidéo (Gemini Live, voix locales, avatar Simli) : voir [APPELS.md](APPELS.md).
+
 ## Résultats Kaggle
 Voir results/retrieval_metrics.json, results/neural_reranker_metrics.json et results/answer_review.csv. Recall@5, nDCG@5 et MRR@10 = 1,0 pour le reranking sur neuf questions de test. Sur cinq réponses évaluées avant déploiement, trois sont rejetées par la validation de citations, une est répondue avec citation structurellement valide, une demande une clarification. Les champs d'évaluation humaine restent vides.

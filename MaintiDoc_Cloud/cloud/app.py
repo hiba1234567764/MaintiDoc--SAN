@@ -11,6 +11,9 @@ import streamlit as st
 for key in (
     "MD_SIGNING_KEY", "MD_READER_PASSWORD", "MD_TECH_PASSWORD",
     "MD_LLM_BACKEND", "MD_API_BASE", "MD_API_MODEL", "MD_API_KEY",
+    "GEMINI_API_KEY", "GEMINI_LIVE_MODEL", "GEMINI_VOICE",
+    "SIMLI_API_KEY", "SIMLI_FACE_ID", "SIMLI_MAX_SECONDS",
+    "MD_STT_MODEL", "MD_STT_LANG", "MD_TTS_VOICE",
 ):
     try:
         value = st.secrets.get(key)
@@ -26,5 +29,6 @@ os.environ.setdefault("OMP_NUM_THREADS", "2")
 os.environ.setdefault("MKL_NUM_THREADS", "2")
 os.environ.setdefault("TOKENIZERS_PARALLELISM", "false")
 root = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(root)) if str(root) not in sys.path else None
+if str(root) not in sys.path:
+    sys.path.insert(0, str(root))
 runpy.run_path(str(root / "app.py"), run_name="__main__")
