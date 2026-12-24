@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Appel MaintiDoc</title><link rel="stylesheet" href="call.css"></head>
+<body data-phase="idle" data-kind="voice">
+<main>
+  <section class="stage" aria-label="Appel">
+    <div class="agent"><div class="disc" id="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v5H4zM4 14h16v5H4zM7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6"/></svg></div></div>
+    <video id="avatar" autoplay playsinline hidden></video><audio id="avatarAudio" autoplay></audio>
+    <video id="self" autoplay playsinline muted hidden aria-label="Votre caméra"></video>
+    <div class="setup" id="setup">
+      <h1>Appeler l'agent</h1>
+      <fieldset><legend>Qui répond ?</legend>
+        <label><input type="radio" name="engine" value="gemini"><span><b>Gemini Live</b><small>Voix à voix en direct, réponse immédiate</small></span></label>
+        <label><input type="radio" name="engine" value="local"><span><b>Mon modèle</b><small>Votre agent et ses citations, à tour de rôle</small></span></label>
+      </fieldset>
+      <p class="hint" id="hint"></p>
+      <div class="go"><button id="voice" class="primary">Appel vocal</button><button id="video">Appel vidéo</button></div>
+    </div>
+    <div class="top"><span id="status" role="status"></span><time id="clock"></time></div>
+    <div class="controls" id="controls">
+      <button id="mute" aria-pressed="false">Couper le micro</button>
+      <button id="cam" aria-pressed="false">Couper la caméra</button>
+      <button id="show">Montrer l'image</button>
+      <button id="hang" class="danger">Raccrocher</button>
+    </div>
+  </section>
+  <p class="notice" id="notice" role="alert" hidden></p>
+  <section class="log" id="log" aria-label="Transcription" aria-live="polite"><p class="empty">La transcription de l'appel s'affiche ici.</p></section>
+</main>
+<script src="simli-client.js"></script><script src="call.js"></script>
+</body></html>
